@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>สุขสันต์วันเกิดน้อยหน่า! 🎉</title>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <div id="flower-container"></div>
+
+    <div id="toast"></div>
+
+    <button id="music-toggle" class="music-button">
+        <span id="music-icon">🎵</span>
+    </button>
+    <audio id="background-music" loop>
+        <source src="./BGsong.mp3" type="audio/mpeg">
+        เบราว์เซอร์ของคุณไม่รองรับการเล่นไฟล์เสียง
+    </audio>
+
+    <div class="page active" id="page1">
+        <div class="card">
+            <img src="./noynah.jpg" alt="คนสำคัญ" class="profile-img" />
+            <p>ถึง น้อยหน่า 💖</p>
+            <button onclick="playClickSound(); nextPage()">
+                กดเพื่อเริ่ม 💌
+            </button>
+        </div>
+    </div>
+
+    <div class="page" id="page2">
+        <div class="card">
+            <img src="./lock.png" alt="กุญแจ" class="lock-img" />
+            <h3>🔒 ใส่รหัสผ่าน 4 หลัก</h3>
+            <input
+                type="password"
+                id="password-input"
+                maxlength="4"
+                placeholder="----"
+            />
+            <button onclick="checkPassword()">
+                ยืนยันรหัส
+            </button>
+        </div>
+    </div>
+
+    <div class="page" id="page3">
+        <div class="card">
+            <img src="./gift.png" alt="ของขวัญ" class="gift-img" />
+            <h3>มีของขวัญมาให้! 🎁</h3>
+            <button onclick="playClickSound(); nextPage()">
+                แกะของขวัญกัน! ✨
+            </button>
+        </div>
+    </div>
+
+    <div class="page" id="page4">
+        <div class="card message-box">
+            <p class="greeting">
+                ถึง... น้อยหน่า 💌<br />
+                มีเรื่องอยากบอก...
+            </p>
+        </div>
+        <button onclick="playClickSound(); nextPage()">
+            อ่านต่อเลย!
+        </button>
+    </div>
+
+    <div class="page" id="page5">
+        <div class="card final-message">
+            <p class="final-text">
+                HBD 🎉🎂 น้อยหน่าาา! 🥳<br /><br />
+                สุขสันต์วันเกิดย้อนหลังอีกรอบนะจ๊ะ 💖 ไม่รู้จะให้อะไรดี
+                เอาเป็นว่าา ส่ง QR code ธนาคารมาเลยแล้วกัน! 💸
+                ขอให้มีความสุขมากๆ ไม่เจ็บไม่ป่วย
+                เงินทองไหลมาเทมา ถ้ามีเยอะก็แบ่งหน่อยก็ดีนะ อิอิ
+                มีเรื่องอะไรไม่สบายใจก็ทักมาได้เสมอ
+                พร้อมรับฟังเป็นที่ระบายให้อยู่ห่างๆ นะ 😊<br /><br />
+                และก็ขอบคุณนะที่ซื้อกระเป๋าสตางค์ให้ด้วยยย
+                ม๊วฟๆๆๆๆ 😘
+            </p>
+            <img src="./final.png" alt="ของขวัญชิ้นสุดท้าย" class="final-img" />
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
